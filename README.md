@@ -12,7 +12,7 @@ make
 ## Utilisation
 
 ```c
-./pipes file1 "commande1" "commande2" file2
+./pipex file1 "commande1" "commande2" file2
 ```
 
 ## Contenu
